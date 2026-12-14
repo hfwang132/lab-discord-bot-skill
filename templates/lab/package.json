@@ -1,0 +1,8 @@
+{
+  "name": "lab-pc-mcp",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

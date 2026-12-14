@@ -1,0 +1,28 @@
+{
+  "rules": [
+    ".bot/runtime/brief-common.md",
+    ".bot/runtime/brief-lab.md",
+    "AGENTS.md",
+    "docs/discord-brief.md"
+  ],
+  "lab": {
+    "enabled": true,
+    "ssh_host": "lab-pc",
+    "work_dir": "C:/Users/<LAB_USER>/Desktop/bot_work",
+    "python": "python"
+  },
+  "web_search": true,
+  "web_fetch": true,
+  "model": "",
+  "effort": "high",
+  "branch": "main",
+  "frozen": [],
+  "register_new": [
+    {
+      "glob": "docs/*.md",
+      "registry": "AGENTS.md",
+      "reason": "新建 docs/ 下的文档前先在 AGENTS.md 里登记用途。"
+    }
+  ],
+  "hourly": ""
+}
